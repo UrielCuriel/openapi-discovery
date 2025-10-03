@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "openapi-discovery": {
+      "comment": "Example configuration using a local file path",
+      "command": "bun",
+      "args": ["run", "C:\\Users\\U. Fernando Curiel\\Projects\\openapi-discovery\\index.ts"],
+      "env": {
+        "OPENAPI_SPEC_PATH": "C:\\Users\\U. Fernando Curiel\\Projects\\openapi-discovery\\example-openapi.yaml"
+      }
+    },
+    "openapi-discovery-remote": {
+      "comment": "Example configuration using a remote URL - only set ONE of OPENAPI_SPEC_PATH or OPENAPI_SPEC_URL",
+      "command": "bun",
+      "args": ["run", "C:\\Users\\U. Fernando Curiel\\Projects\\openapi-discovery\\index.ts"],
+      "env": {
+        "OPENAPI_SPEC_URL": "https://api.example.com/openapi.json"
+      }
+    }
+  }
+}

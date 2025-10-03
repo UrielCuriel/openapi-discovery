@@ -1,0 +1,44 @@
+# Source files (only include compiled dist)
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Development files
+test.ts
+example-openapi.yaml
+bun.lock
+
+# Dependencies
+node_modules
+
+# Build artifacts
+*.tsbuildinfo
+coverage
+*.lcov
+
+# Logs
+logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea
+.vscode
+.DS_Store
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# CI/CD
+.github
+.gitlab-ci.yml
+.travis.yml
+
+# Miscellaneous
+*.tgz
